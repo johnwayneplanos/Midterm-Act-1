@@ -1,0 +1,3 @@
+ID: 2323342234 | Name: John Wayne Planos | Course: BSIT
+ID: 243252353 | Name: Lebron James | Course: BSIT
+ID: 232432343 | Name: Spongebob | Course: BSCS
